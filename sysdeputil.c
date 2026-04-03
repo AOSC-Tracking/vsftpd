@@ -86,6 +86,9 @@
   #include <linux/unistd.h>
   #include <errno.h>
   #include <syscall.h>
+  #if defined(__alpha__)
+    #define __NR_getpid  __NR_getxpid
+  #endif
 #endif
 
 #if defined(__linux__) && !defined(__ia64__) && !defined(__s390__)
