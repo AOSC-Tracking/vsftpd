@@ -871,6 +871,16 @@ Example: deny_file={*.mp3,*.mov,.private}
 
 Default: (none)
 .TP
+.B download_file
+This option may be set to restrict downloads to files with names matching the
+specified pattern. If a filename also matches the
+.BR deny_file
+pattern, the denial takes precedence. For usage and pattern details, see the
+.BR deny_file
+option.
+
+Default: (none)
+.TP
 .B dsa_cert_file
 This option specifies the location of the DSA certificate to use for SSL
 encrypted connections.
@@ -1009,6 +1019,16 @@ Default: DES-CBC3-SHA
 .B ssl_sni_hostname
 If set, SSL connections will be rejected unless the SNI hostname in the
 incoming handshakes matches this value.
+
+Default: (none)
+.TP
+.B upload_file
+This option may be set to restrict uploads to files with names matching the
+specified pattern. If a filename also matches the
+.BR deny_file
+pattern, the denial takes precedence. For usage and pattern details, see the
+.BR deny_file
+option.
 
 Default: (none)
 .TP
